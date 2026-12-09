@@ -402,7 +402,7 @@ const CLUBNOTE=['2026학년도 취업프로젝트 기반 취업동아리 운영 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let aud='staff',sel=[],modes={};const checked=new Set();
-const DRIVE={"f05": "1_gG8HsZCz9DUP1NxSLr-xFxK3_Gtvqk8", "f07": "10CDXDjc1HJYfTjRttocoOVL8XPwJQ6vR", "f08": "15QMQwol7ZnydcJm1onnjz_uP72mvsKj6", "f09": "1-7_75eRras9rFSqTwY4I6YOb2JND6OZB", "f10": "17wUX8-7pzuZQJJTOGz01A-fYSheIOljx", "f12": "1v_R08yBepDOhXgGaWw8PdMiyGjO2zFGv", "f14": "1yeizAJjOF5prCrJJ2UgH2MP3mIe4IdU6", "f15": "1ys1O0hMj-U_2HqW9Xd22ssoKXqP7ItFq", "f20": "1JcTQAUD7mVV5xHuQ-AR6pcC_CTMlF4pn", "f27": "1gstkNXsNAtV528zmGIPIHxAyCkvMnRDt", "f27b": "1oHradAY8yaHJKCb7z-7vrmrLcdQIWXvr", "f27c": "1xHCdN25Wc-qpUyPPl3wYEYFmKuW5fjxj", "priv": "1IwuY_wB4FqrFHV5Iqn4mucZ1KwOvr4y-", "crime": "11TdBAjORjq0LFMWftfIr5pcLNooMCTsw", "c_guide": "1AWDmvrQ3PSmhSY0NSDolCarnSiUt4QRe", "c_plan": "1AgKcFwCFBFQGvdZsRuAxMW-5O8RC7tS3", "c_log": "1Wmwoofdvv8pTMRkRawB-hdNDa8OKEpSx", "c_report": "1lg1bvYyuUJ1atQ5ASV0P7RPI5Sox6uB4", "c07": "1HrYDN67C795_LEUXCiWi1LzOLrcnOHbG", "c_photo": "1UhhJvF_GiH_qoNQAWYQBCjrmUTNEKINI", "c08": "1UL6QFKq-Bp6yCVQ-_zsl_xVzlGIs_sqy", "s_guide": "1YO_0CTvDQn9Ezt67WZSm0jVfRogqV_2F", "s_apply": "1naUlIbR9n6Tq5xVtivRe0V077JI8--2X", "s_log": "1pSEHo5G5K-axhE50EbSI_gFICBq7dfEP", "s_report": "1Crgy2KARRfgTpPd9tw8iToXBJAre0I9u", "s07": "1swmbamaTVvBmcXGuV3_5YthTPnQ6riRb", "s_photo": "1dBbTtpf6gAlNnlq5KMsphhTMaOGWFyt2", "s08": "1NskVixpx3iWumvs-XaGoYijIs9mf0FjP", "f13": "15BGsnkHyf7kxauxuI4TWnH5eqKLb6SfR", "f16": "19F1OK-VW0GhCC12EYELQqM-hepeUee0z", "f17": "1fDTQD9mPZjXnBz9NL4L1GNWp7m9hrsuk", "c17": "1QxTBpCeC_U6yeveoCOl7osilop3gAzmO", "c13": "1FB42uNhPkK0zb3-k7rXwbwrRZlp4vzs_", "s17": "1V9bwaSf6HHODZZOujPqtpMb-S9rgSxoz", "s13": "1QrGUfkMqb2FbeJGs_O3LA_pM85jr_QNZ"};
+const DRIVE={"f05": "1_gG8HsZCz9DUP1NxSLr-xFxK3_Gtvqk8", "f07": "10CDXDjc1HJYfTjRttocoOVL8XPwJQ6vR", "f08": "15QMQwol7ZnydcJm1onnjz_uP72mvsKj6", "f09": "1-7_75eRras9rFSqTwY4I6YOb2JND6OZB", "f10": "17wUX8-7pzuZQJJTOGz01A-fYSheIOljx", "f12": "1v_R08yBepDOhXgGaWw8PdMiyGjO2zFGv", "f14": "1yeizAJjOF5prCrJJ2UgH2MP3mIe4IdU6", "f15": "1ys1O0hMj-U_2HqW9Xd22ssoKXqP7ItFq", "f20": "1JcTQAUD7mVV5xHuQ-AR6pcC_CTMlF4pn", "f27": "1gstkNXsNAtV528zmGIPIHxAyCkvMnRDt", "f27b": "1oHradAY8yaHJKCb7z-7vrmrLcdQIWXvr", "f27c": "1xHCdN25Wc-qpUyPPl3wYEYFmKuW5fjxj", "priv": "1IwuY_wB4FqrFHV5Iqn4mucZ1KwOvr4y-", "crime": "11TdBAjORjq0LFMWftfIr5pcLNooMCTsw", "c_guide": "1AWDmvrQ3PSmhSY0NSDolCarnSiUt4QRe", "c_plan": "1AgKcFwCFBFQGvdZsRuAxMW-5O8RC7tS3", "c_log": "1Wmwoofdvv8pTMRkRawB-hdNDa8OKEpSx", "c_report": "1lg1bvYyuUJ1atQ5ASV0P7RPI5Sox6uB4", "c07": "1mnuNjTOGfqEhGxUnsjQO_sDwhJgW8qz3", "c_photo": "1UhhJvF_GiH_qoNQAWYQBCjrmUTNEKINI", "c08": "1r-TYIrc_MklH4pnNjXBsNfy3__cA4Agy", "s_guide": "1YO_0CTvDQn9Ezt67WZSm0jVfRogqV_2F", "s_apply": "1naUlIbR9n6Tq5xVtivRe0V077JI8--2X", "s_log": "1pSEHo5G5K-axhE50EbSI_gFICBq7dfEP", "s_report": "1Crgy2KARRfgTpPd9tw8iToXBJAre0I9u", "s07": "1ajGa6uz1GdMiOH3Viasl7ylJKsntPICE", "s_photo": "1dBbTtpf6gAlNnlq5KMsphhTMaOGWFyt2", "s08": "13d3K3ZAg954Bwm09PuPk65qefm4s-O3Y", "f13": "15BGsnkHyf7kxauxuI4TWnH5eqKLb6SfR", "f16": "19F1OK-VW0GhCC12EYELQqM-hepeUee0z", "f17": "1fDTQD9mPZjXnBz9NL4L1GNWp7m9hrsuk", "c17": "1QxTBpCeC_U6yeveoCOl7osilop3gAzmO", "c13": "1FB42uNhPkK0zb3-k7rXwbwrRZlp4vzs_", "s17": "1-uJCMBYFVeGsKwfe7AnBjPflqRY1umWu", "s13": "1QrGUfkMqb2FbeJGs_O3LA_pM85jr_QNZ"};
 const gBtn=k=>GUIDES[k]?`<button class="dl gx" type="button" data-g="${k}">작성 예시</button>`:'';
 const fBtn0=k=>!k?'':true?`<a class="dl" href="forms/${F[k][2]}" download="${esc(F[k][3])}">서식 받기</a>`:`<button class="dl" type="button" data-f="${k}">서식 받기</button>`;
 const fBtn=k=>!k?'':`<span class="btns">${gBtn(k)}${(dlApi&&typeof USEL!=='undefined'&&USEL&&(HX[k]||XF[k]))?`<button class="dl fill" type="button" data-ff="${k}">채워서 받기</button>`:fBtn0(k)}</span>`;
@@ -447,7 +447,7 @@ async function zipDownload(keys,label){
   if(!window.JSZip){toast('압축 기능을 불러오지 못했습니다. 새로고침 후 다시 눌러 주세요.');return}
   toast('서식을 모으는 중입니다…');
   try{
-    const p=await getPack();const z=new JSZip();let cnt=0;
+    const p=await getPack(keys);const z=new JSZip();let cnt=0;
     for(const k of keys){try{const f=await buildFile(k);z.file(f.name,f.blob);cnt++}catch(e){const b64=p[F[k][2].split('.')[0]];if(b64){z.file(F[k][3],b64,{base64:true});cnt++}}}
     if(!cnt){toast('받을 서식이 없습니다.');return}
     const blob=await z.generateAsync({type:'blob',mimeType:'application/zip'});
@@ -482,7 +482,7 @@ function fillHwpxXml(xml,sel){
 }
 function fillXlsxSheet(xml,text){return xml.replace(/<c r="B12"([^>]*?)(\/>|>[\s\S]*?<\/c>)/,(m,attrs)=>{const st=(attrs.match(/\ss="\d+"/)||[''])[0];return `<c r="B12"${st} t="inlineStr"><is><t>${xmlEsc(text)}</t></is></c>`})}
 async function buildFile(k){
-  const p=await getPack();const [, , file, name]=F[k];
+  const p=await getPack([k]);const [, , file, name]=F[k];
   if(USEL&&HX[k]){
     const z=await JSZip.loadAsync(p[HX[k]],{base64:true});
     for(const n of Object.keys(z.files).filter(n=>/^Contents\/section\d+\.xml$/.test(n))){z.file(n,fillHwpxXml(await z.file(n).async('string'),USEL))}
@@ -530,14 +530,14 @@ function renderForms(){
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),5000)};
 let dlApi=null,pack=null,dlState='wait';
 const MIME={hwp:'application/x-hwp',xlsx:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'};
-async function getPack(){if(!pack){const r=await fetch('forms.json');if(!r.ok)throw new Error('fetch');pack=await r.json()}return pack}
+const FILES={"s_apply": "s_apply.hwp", "c_guide": "c_guide.hwp", "f12": "f12.hwp", "f10": "f10.hwp", "s_guide": "s_guide.hwp", "h10": "h10.hwpx", "c_photo": "c_photo.hwp", "f20": "f20.hwp", "f08": "f08.hwp", "f27": "f27.hwp", "h08": "h08.hwpx", "s13": "s13.xlsx", "s_log": "s_log.hwp", "c07": "c07.hwp", "f15": "f15.hwp", "h07": "h07.hwpx", "f16": "f16.xlsx", "f07": "f07.hwp", "c17": "c17.xlsx", "s_report": "s_report.hwp", "h15": "h15.hwpx", "f14": "f14.hwp", "s_photo": "s_photo.hwp", "h14": "h14.hwpx", "s17": "s17.xlsx", "c08": "c08.hwp", "c13": "c13.xlsx", "f13": "f13.xlsx", "h12": "h12.hwpx", "c_report": "c_report.hwp", "c_log": "c_log.hwp", "s08": "s08.hwp", "f09": "f09.hwp", "crime": "crime.hwp", "f27b": "f27b.hwp", "priv": "priv.hwp", "s07": "s07.hwp", "f17": "f17.xlsx", "c_plan": "c_plan.hwp", "f27c": "f27c.hwp", "h20": "h20.hwpx", "f05": "f05.hwp"};async function getPack(ks){pack=pack||{};const need=[...new Set((ks||Object.keys(FILES)).flatMap(k=>[k,(typeof HX!=='undefined'&&HX[k])||null]).filter(k=>k&&FILES[k]&&!pack[k]))];await Promise.all(need.map(async k=>{const r=await fetch('forms/'+FILES[k]);if(!r.ok)throw new Error('fetch');const b=new Uint8Array(await r.arrayBuffer());let t='';for(let i=0;i<b.length;i+=0x8000)t+=String.fromCharCode.apply(null,b.subarray(i,i+0x8000));pack[k]=btoa(t)}));return pack}
 async function download(k){
   const [, , file, name]=F[k];
   if(!dlApi){toast('이 화면에서는 내려받기가 되지 않습니다. claude.ai에서 링크를 열어 주세요.');return}
   const isCancel=e=>e&&(e.name==='AbortError'||/cancel|declin|dismiss/i.test(String((e.code||'')+' '+(e.message||''))));
   let u,lastErr;
   try{
-    const p=await getPack();const b64=p[file.split('.')[0]];if(!b64)throw new Error('missing');
+    const p=await getPack([file.split('.')[0]]);const b64=p[file.split('.')[0]];if(!b64)throw new Error('missing');
     const bin=atob(b64);u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
   }catch(e){toast('서식 파일을 불러오지 못했습니다. 잠시 후 다시 눌러 주세요.');return}
   const ext=file.split('.').pop();
